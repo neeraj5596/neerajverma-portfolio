@@ -47,8 +47,8 @@ nav b{font-family:"Bricolage Grotesque";color:var(--ink);margin-right:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
 .card h3{font-size:20px;margin-bottom:4px}.card p{margin:4px 0;color:var(--mute);font-size:15px}
-.slot{display:grid;place-items:center;text-align:center;aspect-ratio:4/3;border:2px dashed var(--line);border-radius:8px;margin-top:14px;color:var(--mute);font-size:13px;cursor:pointer;overflow:hidden;position:relative}
-.slot input{position:absolute;opacity:0;inset:0;cursor:pointer}.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card);pointer-events:none}
+.slot{display:grid;place-items:center;text-align:center;aspect-ratio:4/3;border:2px dashed var(--line);border-radius:8px;margin-top:14px;color:var(--mute);font-size:13px;overflow:hidden;position:relative}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card);pointer-events:none}
 /* skills */
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px 40px}
 .sk h3{font-size:18px;margin:0 0 12px;color:var(--teal)}
@@ -84,7 +84,7 @@ header,section,footer{position:relative;z-index:1}
 <nav><div class="wrap"><b>NKV</b><a href="#about">About</a><a href="#exp">Experience</a><a href="#edu">Education</a><a href="#certs">Certifications</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle theme">◐</button></div></nav>
 
 <header class="hero" id="about"><div class="wrap">
-<div class="head"><label class="slot photo">Tap to add your photo<img src="photos/profile.jpg" alt="Neeraj Kumar Verma" onerror="this.remove()"><input type="file" accept="image/*"></label><div><h1>Neeraj Kumar Verma</h1>
+<div class="head"><label class="slot photo">NKV<img src="profile.jpg" alt="Neeraj Kumar Verma" onerror="this.remove()"></label><div><h1>Neeraj Kumar Verma</h1>
 <p class="role">Linux/Unix System Administrator at HCLTech, growing into DevOps &amp; Cloud</p></div></div><div style="height:20px"></div>
 <div class="term" id="term" aria-label="Terminal intro"></div>
 <div class="btns">
@@ -102,18 +102,18 @@ header,section,footer{position:relative;z-index:1}
 </div></div></section>
 
 <section id="edu"><div class="wrap">
-<h2>Education</h2><p class="sub">Tap a photo box to add your degree image.</p>
+<h2>Education</h2><p class="sub">Degrees from Dr. A.P.J. Abdul Kalam Technical University.</p>
 <div class="grid">
-<div class="card"><h3>M.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2023–2025 · 92%</p><label class="slot">M.Tech degree photo<img src="photos/mtech.jpg" alt="M.Tech degree" onerror="this.remove()"><input type="file" accept="image/*"></label></div>
-<div class="card"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2018–2022 · 79%</p><label class="slot">B.Tech degree photo<img src="photos/btech.jpg" alt="B.Tech degree" onerror="this.remove()"><input type="file" accept="image/*"></label></div>
+<div class="card"><h3>M.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2023–2025 · 92%</p><label class="slot">M.Tech degree<img src="mtech.jpg" alt="M.Tech degree" onerror="this.remove()"></label></div>
+<div class="card"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2018–2022 · 79%</p><label class="slot">B.Tech degree<img src="btech.jpg" alt="B.Tech degree" onerror="this.remove()"></label></div>
 </div></div></section>
 
 <section id="certs"><div class="wrap">
 <h2>Certifications</h2><p class="sub">Cloud credentials and hands-on DevOps training.</p>
 <div class="grid">
-<div class="card"><h3>AZ-104</h3><p>Microsoft Azure Administrator</p><label class="slot">Certificate image<img src="photos/az104.jpg" alt="AZ-104 certificate" onerror="this.remove()"><input type="file" accept="image/*"></label></div>
-<div class="card"><h3>AZ-900</h3><p>Microsoft Azure Fundamentals</p><label class="slot">Certificate image<img src="photos/az900.jpg" alt="AZ-900 certificate" onerror="this.remove()"><input type="file" accept="image/*"></label></div>
-<div class="card"><h3>DevOps &amp; Multi-Cloud</h3><p>Paperlive Learning</p><label class="slot">Certificate image<img src="photos/paperlive.jpg" alt="Paperlive DevOps certificate" onerror="this.remove()"><input type="file" accept="image/*"></label></div>
+<div class="card"><h3>AZ-104</h3><p>Microsoft Azure Administrator</p><label class="slot">Certificate<img src="az104.jpg" alt="AZ-104 certificate" onerror="this.remove()"></label></div>
+<div class="card"><h3>AZ-900</h3><p>Microsoft Azure Fundamentals</p><label class="slot">Certificate<img src="az900.jpg" alt="AZ-900 certificate" onerror="this.remove()"></label></div>
+<div class="card"><h3>DevOps &amp; Multi-Cloud</h3><p>Paperlive Learning</p><label class="slot">Certificate<img src="paperlive.jpg" alt="Paperlive DevOps certificate" onerror="this.remove()"></label></div>
 </div></div></section>
 
 <section id="skills"><div class="wrap">
