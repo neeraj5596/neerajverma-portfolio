@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Neeraj Km Verma — SysAdmin → DevOps</title>
+<title>Neeraj Kumar Verma — Linux/Unix SysAdmin → DevOps</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -42,6 +42,14 @@ nav b{font-family:"Bricolage Grotesque";color:var(--ink);margin-right:auto}
 .step.now::before{background:var(--amber);border-color:var(--amber);animation:p 2s infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 rgba(242,181,68,.6)}100%{box-shadow:0 0 0 14px transparent}}
 .step h3{font-size:22px}.step small{color:var(--mute)}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 32px}
+.path span{padding:8px 16px;border:1.5px solid var(--teal);border-radius:999px;font-weight:500;background:var(--card)}
+.path .at{background:var(--teal);color:var(--bg)}.path .tg{border-style:dashed;color:var(--mute)}
+.path i{color:var(--mute);font-style:normal}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:14px}
+.groups .g{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.groups .g h4{margin:0 0 6px;font:700 15px "Bricolage Grotesque",sans-serif;color:var(--teal)}
+.groups .g ul{margin:0;padding-left:16px;font-size:14px;color:var(--mute)}.groups .g li{margin:3px 0}
 .step ul{margin:10px 0 0;padding-left:18px;color:var(--mute)}
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
@@ -80,7 +88,7 @@ header,section,footer{position:relative;z-index:1}
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
-<div id="intro" role="dialog" aria-label="Welcome"><div><h1>Neeraj Km Verma</h1><p>SysAdmin → DevOps &amp; Cloud Engineer</p><div class="ld"><i></i></div><small>HCLTech · Azure · AWS · Docker · Kubernetes · tap to enter</small></div></div>
+<div id="intro" role="dialog" aria-label="Welcome"><div><h1>Neeraj Kumar Verma</h1><p>Linux/Unix SysAdmin → DevOps &amp; Cloud Engineer</p><div class="ld"><i></i></div><small>HCLTech · Azure · AWS · Docker · Kubernetes · tap to enter</small></div></div>
 <nav><div class="wrap"><b>NKV</b><a href="#about">About</a><a href="#exp">Experience</a><a href="#edu">Education</a><a href="#certs">Certifications</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle theme">◐</button></div></nav>
 
 <header class="hero" id="about"><div class="wrap">
@@ -93,19 +101,26 @@ header,section,footer{position:relative;z-index:1}
 </div></div></header>
 
 <section id="exp"><div class="wrap">
-<h2>Experience</h2><p class="sub">Joined HCLTech in October 2022 and moved up from trainee to analyst.</p>
+<h2>Experience</h2><p class="sub">Joined HCLTech in October 2022 as a Graduate Engineer Trainee and grew into an Analyst role managing Linux and AIX servers.</p>
+<div class="path"><span>Graduate Engineer Trainee</span><i>→</i><span class="at">Analyst</span><i>→</i><span class="tg">Target: DevOps / Cloud Engineer</span></div>
 <div class="tl">
 <div class="step now"><h3>Analyst, Linux/Unix System Administrator</h3><small>HCLTech · Lucknow, India · Present</small>
-<ul><li>Linux/AIX patching, health checks and incident/change requests in Jira</li><li>Vendor cases with Red Hat, LightEdge and Park Place</li><li>HPE iLO and Dell iDRAC hardware management, VMware, Azure VMs</li><li>VG/LV and rsync migrations, AD join, tcpdump troubleshooting, Nginx</li><li>Monitoring with Nagios, Grafana and RRDTool; Veeam backups with the storage team</li></ul></div>
+<div class="groups">
+<div class="g"><h4>Patching &amp; OS administration</h4><ul><li>Linux and AIX patching cycles with pre and post health checks</li><li>VG/LV management and rsync-based data migrations</li><li>Active Directory join for Linux servers</li></ul></div>
+<div class="g"><h4>Incident, change &amp; vendor management</h4><ul><li>Handling incidents and change requests in Jira</li><li>Raising and following up vendor cases with Red Hat, LightEdge and Park Place</li></ul></div>
+<div class="g"><h4>Hardware &amp; virtualization</h4><ul><li>Remote server management with HPE iLO and Dell iDRAC</li><li>VMware virtual machines</li><li>Azure virtual machines</li></ul></div>
+<div class="g"><h4>Monitoring, backup &amp; networking</h4><ul><li>Nagios, Grafana and RRDTool monitoring</li><li>Veeam backups, coordinated with the storage team</li><li>Network troubleshooting with tcpdump</li><li>Nginx web server configuration</li></ul></div>
+<div class="g"><h4>Cloud &amp; DevOps growth</h4><ul><li>AZ-104 and AZ-900 certified</li><li>Hands-on with Docker, Kubernetes, Jenkins, Prometheus and AWS basics (S3, load balancer, auto scaling, IAM)</li></ul></div>
+</div></div>
 <div class="step"><h3>Graduate Engineer Trainee (GET)</h3><small>HCLTech · Joined October 2022</small>
-<ul><li>Started the Linux/Unix infrastructure journey and was promoted to Analyst</li></ul></div>
+<ul><li>Joined HCLTech through the graduate trainee programme and started on Linux/Unix infrastructure support</li><li>Moved up to Analyst after the trainee period</li></ul></div>
 </div></div></section>
 
 <section id="edu"><div class="wrap">
 <h2>Education</h2><p class="sub">Degrees from Dr. A.P.J. Abdul Kalam Technical University.</p>
 <div class="grid">
-<div class="card"><h3>M.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2023–2025 · 92%</p><label class="slot">M.Tech degree<img src="mtech.jpg" alt="M.Tech degree" onerror="this.remove()"></label></div>
-<div class="card"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2018–2022 · 79%</p><label class="slot">B.Tech degree<img src="btech.jpg" alt="B.Tech degree" onerror="this.remove()"></label></div>
+<div class="card"><h3>M.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2023–2025 · 92%</p></div>
+<div class="card"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p><p>2018–2022 · 79%</p></div>
 </div></div></section>
 
 <section id="certs"><div class="wrap">
@@ -170,10 +185,8 @@ function esc(s){return s}
 })();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.width=e.target.dataset.w+"%";io.unobserve(e.target)}})},{threshold:.4});
 document.querySelectorAll(".bar b").forEach(function(b){io.observe(b)});
-document.querySelectorAll(".slot input").forEach(function(inp){inp.addEventListener("change",function(){
- var f=inp.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=document.createElement("img");im.src=r.result;im.alt="Uploaded image";inp.parentNode.innerHTML="";inp.parentNode.appendChild(im)};r.readAsDataURL(f)})});
 document.getElementById("theme").onclick=function(){var r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark"};
-var EMAIL="",PHONE="";
+var EMAIL="neerajbhanu143@gmail.com",PHONE="+91 9264992125";
 if(EMAIL){var m=document.getElementById("c-mail");m.hidden=false;m.href="mailto:"+EMAIL;m.querySelector("b").textContent=EMAIL}
 if(PHONE){var p=document.getElementById("c-tel");p.hidden=false;p.href="tel:"+PHONE.replace(/\s/g,"");p.querySelector("b").textContent=PHONE}
 (function(){
